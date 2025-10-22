@@ -1,0 +1,56 @@
+<section class="products">
+  <h2>Discover New Books</h2>
+  <div class="product-list">
+
+    <!-- Existing Cards -->
+    <div class="card">
+      <img src="books/this-was-our-pact.jpg" alt="This was our pact">
+      <p class="title">This was our pact</p>
+      <p class="author">Ryan Andrews</p>
+      <p class="price">$7.49</p>
+      <button>Add</button>
+    </div>
+
+    <div class="card">
+      <img src="books/famous-five.jpg" alt="Famous Five">
+      <p class="title">Famous Five</p>
+      <p class="author">Enid Blyton</p>
+      <p class="price">$4.59</p>
+      <button>Add</button>
+    </div>
+
+    <!-- Added Cards -->
+    <div class="card">
+      <img src="books/harry-potter.jpg" alt="Harry Potter">
+      <p class="title">Harry Potter</p>
+      <p class="author">J.K. Rowling</p>
+      <p class="price">$10.00</p>
+      <button>Add</button>
+    </div>
+
+    <div class="card">
+      <img src="books/matilda.jpg" alt="Matilda">
+      <p class="title">Matilda</p>
+      <p class="author">Roald Dahl</p>
+      <p class="price">$6.80</p>
+      <button>Add</button>
+    </div>
+
+    <div class="card">
+      <img src="books/young-readers.jpg" alt="For Young Readers">
+      <p class="title">For Young Readers</p>
+      <p class="author">Ruskin Bond</p>
+      <p class="price">$7.29</p>
+      <button>Add</button>
+    </div>
+
+    <div class="card">
+      <img src="books/diary-kid.jpg" alt="Wimpy Kid - DIY">
+      <p class="title">Wimpy Kid - DIY</p>
+      <p class="author">Jeff Kinney</p>
+      <p class="price">$4.99</p>
+      <button>Add</button>
+    </div>
+
+  </div>
+</section>

@@ -1,0 +1,49 @@
+<section class="products">
+  <h2>Discover New Games</h2>
+  <div class="product-list">
+
+    <div class="card">
+      <img src="games/dart-board.jpg" alt="Dart Board">
+      <p class="title">Dart Board</p>
+      <p class="price">$17.49</p>
+      <button>Add</button>
+    </div>
+
+    <div class="card">
+      <img src="games/connect4.jpg" alt="Connect 4">
+      <p class="title">Connect 4</p>
+      <p class="price">$19.99</p>
+      <button>Add</button>
+    </div>
+
+    <div class="card">
+      <img src="games/jenga.jpg" alt="Jenga">
+      <p class="title">Jenga</p>
+      <p class="price">$20.99</p>
+      <button>Add</button>
+    </div>
+
+    <div class="card">
+      <img src="games/monopoly.jpg" alt="Monopoly">
+      <p class="title">Monopoly</p>
+      <p class="price">$19.49</p>
+      <button>Add</button>
+    </div>
+
+    <!-- Extra Game Cards -->
+    <div class="card">
+      <img src="games/snake-ladder.jpg" alt="Snake & Ladder">
+      <p class="title">Snake & Ladder</p>
+      <p class="price">$8.99</p>
+      <button>Add</button>
+    </div>
+
+    <div class="card">
+      <img src="games/memory-match.jpg" alt="Memory Match">
+      <p class="title">Memory Match</p>
+      <p class="price">$9.99</p>
+      <button>Add</button>
+    </div>
+
+  </div>
+</section>
